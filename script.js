@@ -1,0 +1,1 @@
+(function(){const p=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('[data-page]').forEach(a=>{if(a.getAttribute('data-page')===p)a.classList.add('active');});})();
